@@ -1,0 +1,8 @@
+{
+  "rate": {"v": 0, "t": 0},
+  "items": [
+    {"id":"s1","name":"HP 830 i5 16-256","qty":5,"retail":1748,"whole":1623,"t":0},
+    {"id":"s2","name":"HP 830 i5 8-256","qty":5,"retail":1270,"whole":1179,"t":0},
+    {"id":"s3","name":"HP G4 800 8-256","qty":20,"retail":723,"whole":672,"t":0}
+  ]
+}
